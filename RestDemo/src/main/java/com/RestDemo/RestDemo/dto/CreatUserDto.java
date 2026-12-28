@@ -1,0 +1,29 @@
+package com.RestDemo.RestDemo.dto;
+
+public class CreatUserDto {
+    private String email;
+    private String name;
+
+    public CreatUserDto(String email, String name) {
+        this.email = email;
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+
+}
